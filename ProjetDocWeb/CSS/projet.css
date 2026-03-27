@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 16px;
+}
+body {
+    font-family:  serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+/* Style du menu de navigation */
+#menu ul {
+    list-style-type: none;
+    background-color: #333;
+    text-align: center;
+}
+#menu ul li {
+    display: inline;
+}
+#menu ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px;
+    display: inline-block;
+}
+#menu ul li a:hover,
+#menu ul li a:focus {
+    background-color: #555;
+}
+hr.ligne {
+    margin-top: 10px;
+    border: none;
+    height: 2px;
+    background-color: #333;
+}
+
+
+
+
+/* Sous-menu */
+.listeMenu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.listeMenu > li {
+    position: relative;
+}
+.sousListe {
+    position: absolute;
+    left: 0;
+    display: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+}
+.listeMenu > li:hover .sousListe {
+    display: block;
+}
+#menu ul li:hover .sousListe {
+    display: block;
+}
+.sousListe li {
+    display: block;
+    text-align: left;
+}
+
+/* Style du titre  */
+#titre {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+    text-align: center;
+    background-color: #ddd;
+}
+#titre img {
+    width: 100px;
+    height: auto;
+    margin-right: 10px;
+}
+.title {
+    font-size: 26px;
+    color: #333;
+}
+h3{
+    color: #0056b3;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.section {
+    color: #0077cc;
+    font-weight: bold;
+}
+
+/* Contenu principal */
+#contenu {
+    padding: 20px;
+    background-color: #fff;
+    margin: 20px;
+    border-radius: 8px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/*  contenu styles des listes */
+#contenu ul.liste1{
+    margin-left : 50px ;
+    margin-right : 50px ;
+    text-align : justify ;
+    line-height: 2;
+  }
+ #contenu ol.liste2{
+    margin-left : 100px ;
+    margin-right : 100px ;
+    text-align : justify ;
+    line-height: 2;
+  }
+  #contenu ul.source {
+    border-width : 2px;
+   border-style: inherit;
+   border-spacing : 5px ;
+     font-weight: 300;
+     margin-left: 50px;
+
+   }
+ #contenu  ul.liste3 {
+    color : rgb(130, 69, 69) ;
+}
+#contenu  .liste4{
+    margin-left: 50px;
+}
+
+/* contenu style des liens externes*/
+#contenu ul.liste3 li  a.liensExt1{
+    font-style: italic;
+    color: rgb(177, 75, 32);
+    text-decoration:none;
+}
+#contenu ul.liste3 li  a.liensExt1:hover{
+    background:#399322;
+    color: #e9eef0;
+}
+.liensExt{
+    font-style: italic;
+}
+
+.liensExt:hover{
+        background:rgb(18, 82, 220);
+        color: #e9eef0;
+
+    }
+/*style de paragraphe*/
+.paragraphe {
+    text-indent: 0.5cm;
+    text-align: justify;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+p.paragraphe::first-letter{
+    font-size: 1.4em;
+    font-weight: bolder;
+
+}
+
+/*style des tableaux*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid #ccc;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background-color: #f4f4f4;
+}
+
+
+/* style des images*/
+#imgAcceuil {
+    display: flex;
+    justify-content: center;
+}
+.imgGauche, .imgDroite {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.imgGauche {
+    float: left;
+    margin-right: 20px;
+}
+.imgDroite {
+    float: right;
+    margin-left: 20px;
+}
+.img-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.img-block {
+    text-align: center;
+    background-color: #f5f1f1;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+.imgActu {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+.imgActu:hover {
+    transform: scale(1.05);
+}
+.imgActu + br {
+    display: none;
+}
+.imgActu + a {
+    display: block;
+    margin-top: 5px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+.imgActu + a:hover {
+    color: #007bff;
+}
+.imgCentre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* Pied de page */
+#auteurs {
+    font-size: 0.8em;
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
+.autBK, .autKB {
+    margin-bottom: 5px;
+}

@@ -1,0 +1,30 @@
+*******************************************************Convertir MD en HTML avec Pandoc***************************************************************************
+
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/index.md  -o ProjetDocWeb/HTML/index.html
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/fichier1.md  -o ProjetDocWeb/HTML/fichier1.html
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/fichier2.md  -o ProjetDocWeb/HTML/fichier2.html
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/fichier3.md  -o ProjetDocWeb/HTML/fichier3.html
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/fichier4.md  -o ProjetDocWeb/HTML/fichier4.html
+pandoc -f commonmark -t html ProjetDocWeb/MarkDown/fichier5.md  -o ProjetDocWeb/HTML/fichier5.html
+
+
+
+
+ *******************************************************Convertir MD en HTML avec Pandoc et lui associer une feuille du style :**************************************
+
+
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Accueil" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/index.md  -o ProjetDocWeb/HTML/index.html
+
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Hisoire et origine" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/fichier1.md  -o ProjetDocWeb/HTML/fichier1.html
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Culture et valeurs" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/fichier2.md  -o ProjetDocWeb/HTML/fichier2.html
+
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Sport et Athlètes" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/fichier3.md  -o ProjetDocWeb/HTML/fichier3.html
+
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Actualité et ressources" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/fichier4.md  -o ProjetDocWeb/HTML/fichier4.html
+
+pandoc -f commonmark -t html -s --template ProjetDocWeb/HTML/template.html --metadata pagetitle="Sources utilistées" --metadata css=" ProjetDocWeb/CSS/projet.css"  ProjetDocWeb/MarkDown/fichier5.md  -o ProjetDocWeb/HTML/fichier5.html
